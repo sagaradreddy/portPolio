@@ -34,7 +34,7 @@ const Projects = () => {
                 <Card.Text>
                   An e-commerce application built with React , bootstrap.
                 </Card.Text>
-                <a href="https://e-shop-theta-dusky.vercel.app/">
+                <a href="https://e-shop-ysoa.vercel.app/">
                   <Button variant="primary">View</Button>
                 </a>
               </Card.Body>
